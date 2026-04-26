@@ -1,0 +1,142 @@
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #F3F4FE;
+  background-color: #F2F2F2;
+  word-spacing: 2px;
+  line-height: 22px;
+}
+
+.container {
+  margin: 20px 50px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+}
+
+.left {
+  background-color: #3D4A59;
+  padding: 25px;
+  width: 350px;
+  min-height: 100vh; 
+  overflow-y: auto; 
+  transition: all 0.3s ease;
+}
+
+.pic {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  object-position: center top;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: block;
+  margin: auto;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+.pic:hover{
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.section-title {
+  border-bottom: 1px solid #aaa;
+  padding-bottom: 8px;
+  margin: 30px 0;
+  transition: all 0.3s ease;
+}
+
+.section-title:hover {
+  color: #0077ff;
+  border-color: #0077ff;
+  letter-spacing: 1px;
+}
+
+.left p,
+.left span,
+.left h3,
+.left h4 {
+  transition: all 0.3s ease;
+}
+
+.left p:hover,
+.left span:hover,
+.left h3:hover,
+.left h4:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+.right {
+  background-color: #FFFFFF;
+  color: #000;
+  height: 178vh;
+  width: 800px;
+  padding: 25px 25px 25px 50px;
+  transition: all 0.3s ease;
+}
+
+.name {
+  line-height: 30px;
+  color: #313335;
+  font-size: 50px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.name:hover {
+  color: #0077ff;
+  transform: scale(1.05);
+  letter-spacing: 2px;
+}
+
+.about-field {
+  font-size: 28px;
+  color: #ad9d9d;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.about-field:hover {
+  color: #555;
+  transform: translateX(10px);
+}
+
+.about-me,
+.project-description,
+.experience-description,
+.certification-description {
+  font-size: 18px;
+  width: 780px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.about-me:hover,
+.project-description:hover,
+.experience-description:hover,
+.certification-description:hover {
+  color: #333;
+}
+
+.right h2,
+.right h3 {
+  transition: all 0.3s ease;
+}
+
+li {
+  margin-bottom: 10px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+}
